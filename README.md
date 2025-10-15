@@ -83,8 +83,9 @@ Busco **estágio em Desenvolvimento de Sistemas / Desenvolvimento Web** onde eu 
 - GitHub: `https://github.com/Marcio-ADS1`
 
 ---
-### ✨ “A tecnologia só faz sentido quando melhora a vida das pessoas.”  
+<p>### ✨ “A tecnologia só faz sentido quando melhora a vida das pessoas.” <br> 
 *— Márcio, desenvolvedor em formação com foco em inovação, IA e crescimento constante.*
+  <p>
 ---
 <p align="center">
   Made with ❤️ — Em formação como desenvolvedor • Sempre aprendendo
