@@ -78,7 +78,7 @@ Busco **estágio em Desenvolvimento de Sistemas / Desenvolvimento Web** onde eu 
 ---
 
 ## ✅ Como me contatar
-- Email: `email@exemplo.com`  
+- Email: `marcio.ifh@gmail.com`  
 - LinkedIn: `https://linkedin.com/in/seu-link`  
 - GitHub: `https://github.com/Marcio-ADS1`
 
